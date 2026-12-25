@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>饭否助手 (Fanfou+)</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="../../icons/icon48.png" alt="Fanfou+" class="brand-icon" />
+      <div>
+        <h1>饭否助手</h1>
+        <p class="subtitle">Fanfou+ 简约增强</p>
+      </div>
+    </div>
+    <a class="home-link" href="https://fanfou.com/home" target="_blank" rel="noopener">打开饭否 ↗</a>
+  </header>
+
+  <main class="main">
+    <section class="card">
+      <h2 class="section-title">常用设置</h2>
+
+      <label class="row">
+        <span>增强相册消息流</span>
+        <input type="checkbox" id="opt-album-enhanced" />
+      </label>
+
+      <div class="row">
+        <span>时间线默认筛选</span>
+        <select id="opt-timeline-filter">
+          <option value="all">全部消息</option>
+          <option value="original">仅原创</option>
+          <option value="original_and_quote">原创 + 带评转发</option>
+          <option value="repost">仅转发</option>
+          <option value="photo">只看带图</option>
+          <option value="special">★ 特别关注</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2 class="section-title">★ 特别关注 (<span id="special-count">0</span>)</h2>
+      </div>
+
+      <form id="add-special-form" class="add-form">
+        <input
+          type="text"
+          id="add-special-id"
+          placeholder="输入饭否 ID 或主页链接添加..."
+          autocomplete="off"
+        />
+        <button type="submit">添加</button>
+      </form>
+
+      <ul id="special-list" class="special-list"></ul>
+      <p id="special-empty" class="empty-hint">
+        暂无特别关注。可在饭否用户主页或时间线上点 ☆ 添加，或在上方输入 ID 添加。
+      </p>
+    </section>
+  </main>
+
+  <script src="../shared/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

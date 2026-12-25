@@ -1,0 +1,1592 @@
+/* ===== Fanfou+ (饭否助手) — X-Inspired Minimalist Modern Theme ===== */
+
+.ffx-hidden {
+  display: none !important;
+}
+
+body.ffx-no-scroll {
+  overflow: hidden !important;
+}
+
+/* ================================================================
+   1. X-Inspired Page Shell, Typography & Layout (Active at document_start)
+   ================================================================ */
+body:not(.beforelogin) {
+  background: #f7f9f9 !important;
+  background-image: none !important;
+  color: #0f1419 !important;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", "Segoe UI", Roboto, sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+body:not(.beforelogin) * {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", "Segoe UI", Roboto, sans-serif;
+}
+
+body:not(.beforelogin) a {
+  color: #1d9bf0;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+body:not(.beforelogin) a:hover {
+  background-color: transparent;
+  color: #1a8cd8;
+  text-decoration: underline;
+}
+
+body:not(.beforelogin) #container {
+  width: 920px !important;
+  max-width: 96vw !important;
+  margin: 0 auto !important;
+  padding: 0 0 36px !important;
+}
+
+/* Header & Navigation */
+body:not(.beforelogin) #header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 4px 12px !important;
+  height: auto !important;
+}
+
+body:not(.beforelogin) #navigation,
+body:not(.beforelogin) #navigation .ui-roundedbox-corner,
+body:not(.beforelogin) #navigation .ui-roundedbox-content {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+body:not(.beforelogin) #navigation ul {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+}
+
+body:not(.beforelogin) #navigation li a {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  color: #0f1419 !important;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: background-color 0.15s;
+}
+
+body:not(.beforelogin) #navigation li a:hover {
+  background: rgba(15, 20, 25, 0.08) !important;
+  color: #0f1419 !important;
+}
+
+body:not(.beforelogin) #navigation li a.ffx-nav-active,
+body:not(.beforelogin) #navigation li a.ffx-nav-active:hover {
+  background: #0f1419 !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+/* Main Two-Column Card */
+body:not(.beforelogin) table#columns {
+  width: 100% !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  background: #ffffff !important;
+  border: 1px solid #eff3f4 !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(15, 20, 25, 0.04);
+}
+
+body:not(.beforelogin) td#main {
+  width: 620px !important;
+  padding: 16px 20px 24px !important;
+  background: #ffffff !important;
+  vertical-align: top;
+}
+
+body:not(.beforelogin) td#sidebar {
+  width: 280px !important;
+  padding: 16px !important;
+  background: #ffffff !important;
+  border-left: 1px solid #eff3f4 !important;
+  vertical-align: top;
+  border-radius: 0 !important;
+}
+
+/* Compose Box (#update / #phupdate) */
+body:not(.beforelogin) #update,
+body:not(.beforelogin) #phupdate {
+  width: 100% !important;
+  margin: 0 0 14px !important;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eff3f4;
+}
+
+body:not(.beforelogin) #update h2,
+body:not(.beforelogin) #phupdate h2 {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #0f1419 !important;
+  margin-bottom: 8px !important;
+}
+
+body:not(.beforelogin) #update .textarea-wrapper,
+body:not(.beforelogin) #phupdate .textarea-wrapper {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  border: 1px solid #cfd9de !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  padding: 2px !important;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+body:not(.beforelogin) #update .textarea-wrapper-active,
+body:not(.beforelogin) #phupdate .textarea-wrapper-active,
+body:not(.beforelogin) #update .textarea-wrapper:focus-within,
+body:not(.beforelogin) #phupdate .textarea-wrapper:focus-within {
+  border-color: #1d9bf0 !important;
+  box-shadow: 0 0 0 2px rgba(29, 155, 240, 0.15) !important;
+}
+
+body:not(.beforelogin) #update textarea,
+body:not(.beforelogin) #phupdate textarea {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 8px 10px !important;
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+  color: #0f1419 !important;
+  border-radius: 10px !important;
+  background: transparent !important;
+}
+
+body:not(.beforelogin) #update .formbutton,
+body:not(.beforelogin) #phupdate .formbutton {
+  background: #1d9bf0 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 9999px !important;
+  height: 34px !important;
+  line-height: 34px !important;
+  padding: 0 18px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+body:not(.beforelogin) #update .formbutton:hover,
+body:not(.beforelogin) #phupdate .formbutton:hover {
+  background: #1a8cd8 !important;
+  color: #ffffff !important;
+}
+
+/* Timeline Notification Banner ("有 N 条新消息") */
+body:not(.beforelogin) #timeline-notification {
+  margin: 0 0 8px !important;
+}
+
+body:not(.beforelogin) #timeline-notification a {
+  display: block;
+  text-align: center;
+  padding: 10px 14px !important;
+  background: #f7f9f9 !important;
+  border: 1px solid #eff3f4 !important;
+  border-radius: 12px !important;
+  color: #1d9bf0 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+body:not(.beforelogin) #timeline-notification a:hover {
+  background: #edf5fb !important;
+}
+
+/* Footer */
+body:not(.beforelogin) #footer,
+body:not(.beforelogin) #footer .ui-roundedbox-corner,
+body:not(.beforelogin) #footer .ui-roundedbox-content {
+  background: transparent !important;
+  border: none !important;
+  color: #536471 !important;
+  font-size: 12px !important;
+}
+
+/* ================================================================
+   2. X-Style Sticky Filter Tab Bar
+   ================================================================ */
+.ffx-filter-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin: 0 -20px 0;
+  padding: 0 12px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid #eff3f4;
+  border-bottom: 1px solid #eff3f4;
+}
+
+.ffx-filter-tabs {
+  display: flex;
+  align-items: stretch;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.ffx-filter-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.ffx-filter-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 12px 12px;
+  border: none;
+  background: transparent;
+  color: #536471;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.ffx-filter-tab:hover {
+  background: rgba(15, 20, 25, 0.05);
+  color: #0f1419;
+}
+
+.ffx-filter-tab.is-active {
+  color: #0f1419;
+  font-weight: 700;
+}
+
+.ffx-filter-tab.is-active::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  height: 3px;
+  border-radius: 9999px;
+  background: #1d9bf0;
+}
+
+.ffx-filter-count {
+  padding: 1px 6px;
+  border-radius: 9999px;
+  background: #eff3f4;
+  color: #536471;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 15px;
+}
+
+.ffx-filter-tab.is-active .ffx-filter-count {
+  background: rgba(29, 155, 240, 0.12);
+  color: #1d9bf0;
+}
+
+.ffx-filter-empty {
+  margin: 24px 0;
+  padding: 28px 16px;
+  text-align: center;
+  background: #f7f9f9;
+  border-radius: 16px;
+  color: #536471;
+  font-size: 14px;
+}
+
+.ffx-empty-text {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.ffx-empty-btn {
+  margin: 0 5px;
+  padding: 7px 16px;
+  border: 1px solid #0f1419;
+  border-radius: 9999px;
+  background: #0f1419;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ffx-empty-btn:hover {
+  opacity: 0.88;
+}
+
+.ffx-empty-btn-secondary {
+  background: #ffffff;
+  color: #0f1419;
+  border-color: #cfd9de;
+}
+
+.ffx-empty-btn-secondary:hover {
+  background: #eff3f4;
+  opacity: 1;
+}
+
+/* ================================================================
+   3. X-Style Timeline Stream (#stream)
+   ================================================================ */
+body:not(.beforelogin) #stream {
+  margin: 0 -20px !important;
+}
+
+body:not(.beforelogin) #stream h3 {
+  padding: 12px 20px !important;
+  border-bottom: 1px solid #eff3f4 !important;
+  color: #536471 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+body:not(.beforelogin) #stream ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+body:not(.beforelogin) #stream li,
+body:not(.beforelogin) #stream .wa li {
+  position: relative !important;
+  width: auto !important;
+  box-sizing: border-box !important;
+  padding: 14px 20px 12px 72px !important;
+  border-bottom: 1px solid #eff3f4 !important;
+  background: #ffffff;
+  font-size: 15px !important;
+  line-height: 1.55 !important;
+  color: #0f1419 !important;
+  min-height: 68px !important;
+  transition: background-color 0.12s ease;
+}
+
+body:not(.beforelogin) #stream li:hover,
+body:not(.beforelogin) #stream .wa li:hover {
+  background: #f7f9f9;
+}
+
+/* Profile page without avatars */
+body:not(.beforelogin) #stream ol:not(.wa) li {
+  padding: 14px 20px 12px 20px !important;
+}
+
+/* Circular Avatar */
+body:not(.beforelogin) #stream li a.avatar {
+  float: left !important;
+  margin-left: -54px !important;
+  margin-top: 2px !important;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  background: transparent !important;
+}
+
+body:not(.beforelogin) #stream li a.avatar img,
+body:not(.beforelogin) #stream.message li a.avatar img {
+  display: block !important;
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  border: 1px solid rgba(15, 20, 25, 0.06) !important;
+}
+
+/* Author Name */
+body:not(.beforelogin) #stream li a.author {
+  float: none !important;
+  display: inline !important;
+  margin-right: 6px !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #0f1419 !important;
+  text-decoration: none !important;
+}
+
+body:not(.beforelogin) #stream li a.author:hover {
+  text-decoration: underline !important;
+  background: transparent !important;
+  color: #0f1419 !important;
+}
+
+/* Message Content */
+body:not(.beforelogin) #stream li span.content {
+  display: inline;
+  font-size: 15px !important;
+  line-height: 1.55 !important;
+  color: #0f1419;
+  word-break: break-word;
+}
+
+body:not(.beforelogin) #stream li span.content a:not(.photo) {
+  color: #1d9bf0 !important;
+  text-decoration: none !important;
+}
+
+body:not(.beforelogin) #stream li span.content a:not(.photo):hover {
+  text-decoration: underline !important;
+  background: transparent !important;
+}
+
+/* --- Weibo-Style Repost Chain & Original Quote Card --- */
+.ffx-repost-comment {
+  display: inline;
+  color: #0f1419;
+}
+
+.ffx-chain-item {
+  color: #536471;
+  font-size: 14px;
+}
+
+.ffx-chain-sep {
+  color: #8b98a5;
+}
+
+.ffx-chain-author {
+  font-weight: 600;
+}
+
+.ffx-quote-card {
+  display: block;
+  margin: 8px 0 4px;
+  padding: 10px 14px;
+  background: #f7f9f9;
+  border: 1px solid #e6ecf0;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #2c363f;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+body:not(.beforelogin) #stream li:hover .ffx-quote-card {
+  background: #f0f4f7;
+  border-color: #dce5ec;
+}
+
+.ffx-quote-header {
+  margin-bottom: 3px;
+}
+
+.ffx-quote-author,
+.ffx-quote-author-text {
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  color: #0f1419 !important;
+}
+
+.ffx-quote-body {
+  color: #2c363f;
+  word-break: break-word;
+}
+
+.ffx-quote-card a.photo.ffx-photo-enlarged {
+  margin: 8px 0 2px !important;
+}
+
+/* --- Repost Badges --- */
+.ffx-rt-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  background: #eff3f4;
+  color: #536471;
+}
+
+.ffx-rt-badge[data-type="quote-rt"] {
+  background: rgba(29, 155, 240, 0.1);
+  color: #1d9bf0;
+}
+
+/* Timestamp & Meta */
+body:not(.beforelogin) #stream li span.stamp {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px !important;
+  font-size: 12px !important;
+  color: #536471 !important;
+}
+
+body:not(.beforelogin) #stream li span.stamp a,
+body:not(.beforelogin) #stream li.light span.stamp a,
+body:not(.beforelogin) #stream li.light span.stamp .reply a,
+body:not(.beforelogin) #stream li span.stamp .reply a {
+  border: none !important;
+  background: transparent !important;
+  color: #536471 !important;
+  text-decoration: none !important;
+  padding: 0 !important;
+}
+
+body:not(.beforelogin) #stream li span.stamp a:hover,
+body:not(.beforelogin) #stream li.light span.stamp a:hover,
+body:not(.beforelogin) #stream li.light span.stamp .reply a:hover,
+body:not(.beforelogin) #stream li span.stamp .reply a:hover {
+  background: transparent !important;
+  color: #1d9bf0 !important;
+  text-decoration: underline !important;
+}
+
+/* ================================================================
+   4. Unified X-Style Action Bar (Reply / Repost / Favorite / Delete)
+   ================================================================ */
+body:not(.beforelogin) #stream li .op,
+body:not(.beforelogin) #stream .wa li .op {
+  position: static !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin-top: 8px !important;
+  margin-left: -8px !important;
+  z-index: 1;
+}
+
+body:not(.beforelogin) #stream li span.op .star,
+body:not(.beforelogin) #stream li.unlight span.op .star,
+body:not(.beforelogin) #stream li.light span.op .star {
+  display: none !important;
+}
+
+body:not(.beforelogin) #stream li span.op a,
+body:not(.beforelogin) #stream li.unlight span.op a,
+body:not(.beforelogin) #stream li.light span.op a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  visibility: visible !important;
+  width: auto !important;
+  height: 28px !important;
+  margin: 0 !important;
+  padding: 0 9px !important;
+  border-radius: 9999px !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: #536471 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: 28px !important;
+  text-indent: 0 !important;
+  text-decoration: none !important;
+  overflow: visible !important;
+  transition: color 0.15s, background-color 0.15s !important;
+}
+
+/* Unified hover color for Reply / Repost / Favorite */
+body:not(.beforelogin) #stream li span.op a:hover {
+  color: #1d9bf0 !important;
+  background: rgba(29, 155, 240, 0.1) !important;
+}
+
+/* Only attach icon mask to known action classes (never render an empty solid box) */
+body:not(.beforelogin) #stream li span.op a.reply::before,
+body:not(.beforelogin) #stream li span.op a.repost::before,
+body:not(.beforelogin) #stream li span.op a.share::before,
+body:not(.beforelogin) #stream li span.op a.fav::before,
+body:not(.beforelogin) #stream li span.op a.faved::before,
+body:not(.beforelogin) #stream li span.op a.delete::before {
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+/* Reply icon */
+body:not(.beforelogin) #stream li span.op a.reply::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z'/%3E%3C/svg%3E");
+}
+
+/* Repost icon */
+body:not(.beforelogin) #stream li span.op a.repost::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z'/%3E%3C/svg%3E");
+}
+
+/* Favorite icon (Fanfou uses .share for favorite, .share.faved when favorited) */
+body:not(.beforelogin) #stream li span.op a.share::before,
+body:not(.beforelogin) #stream li span.op a.fav::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z'/%3E%3C/svg%3E");
+}
+
+body:not(.beforelogin) #stream li span.op a.faved::before,
+body:not(.beforelogin) #stream li span.op a.share.faved::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20.884 13.19c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20.884 13.19c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z'/%3E%3C/svg%3E");
+}
+
+body:not(.beforelogin) #stream li span.op a.faved,
+body:not(.beforelogin) #stream li span.op a.share.faved {
+  color: #1d9bf0 !important;
+}
+
+/* Delete icon */
+body:not(.beforelogin) #stream li span.op a.delete::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M16 6V4.5C16 3.12 14.88 2 13.5 2h-3C9.11 2 8 3.12 8 4.5V6H3v2h1.06l.81 11.21C4.98 20.78 6.28 22 7.86 22h8.27c1.58 0 2.88-1.22 3-2.79L19.93 8H21V6h-5zm-6-1.5c0-.28.22-.5.5-.5h3c.27 0 .5.22.5.5V6h-4V4.5zm7.13 14.57c-.04.52-.47.93-1 .93H7.86c-.53 0-.96-.41-1-.93L6.07 8h11.85l-.79 11.07z'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M16 6V4.5C16 3.12 14.88 2 13.5 2h-3C9.11 2 8 3.12 8 4.5V6H3v2h1.06l.81 11.21C4.98 20.78 6.28 22 7.86 22h8.27c1.58 0 2.88-1.22 3-2.79L19.93 8H21V6h-5zm-6-1.5c0-.28.22-.5.5-.5h3c.27 0 .5.22.5.5V6h-4V4.5zm7.13 14.57c-.04.52-.47.93-1 .93H7.86c-.53 0-.96-.41-1-.93L6.07 8h11.85l-.79 11.07z'/%3E%3C/svg%3E");
+}
+
+body:not(.beforelogin) #stream li span.op a.delete:hover {
+  color: #f4212e !important;
+  background: rgba(244, 33, 46, 0.1) !important;
+}
+
+/* ================================================================
+   5. Enlarged X-Style Media Cards (Always On)
+   ================================================================ */
+body:not(.beforelogin) #stream li span.content a.photo {
+  float: none !important;
+  display: block !important;
+  clear: both;
+  margin: 10px 0 4px 0 !important;
+  padding: 0 !important;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #cfd9de;
+  background: #f7f9f9 !important;
+  line-height: 0;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+body:not(.beforelogin) #stream li span.content a.photo:hover {
+  border-color: #1d9bf0;
+  box-shadow: 0 2px 10px rgba(15, 20, 25, 0.08);
+}
+
+body:not(.beforelogin) #stream li span.content a.photo img {
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: min(100%, 480px) !important;
+  max-height: 420px !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  object-fit: contain;
+}
+
+/* ================================================================
+   6. Special Follow (Timeline Highlight, Profile Buttons & Sidebar)
+   ================================================================ */
+body:not(.beforelogin) #stream li.ffx-special-post {
+  background: #fffdf5 !important;
+  box-shadow: inset 3px 0 0 #f5b301;
+}
+
+body:not(.beforelogin) #stream li.ffx-special-post:hover {
+  background: #fff9e6 !important;
+}
+
+/* Profile Page Action Buttons */
+.ffx-profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 8px;
+}
+
+.ffx-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 14px;
+  border: 1px solid #cfd9de;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f1419 !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.ffx-action-btn:hover {
+  background: #eff3f4 !important;
+  border-color: #b8c5cc;
+  color: #0f1419 !important;
+  text-decoration: none !important;
+}
+
+.ffx-action-btn.is-starred {
+  background: #fff8db;
+  border-color: #f5c842;
+  color: #8a6100 !important;
+}
+
+.ffx-action-btn.is-starred:hover {
+  background: #fff1ba !important;
+}
+
+/* X-Style Right Sidebar — Clean 3-Card Layout (Profile, Special Follow, NavTabs) */
+body:not(.beforelogin) #sidebar .ffx-sb-hidden,
+body:not(.beforelogin) #sidebar #searchr,
+body:not(.beforelogin) #sidebar #goodapp,
+body:not(.beforelogin) #sidebar #reminder,
+body:not(.beforelogin) #sidebar .stabs:not(#navtabs):not(.ffx-sb-nav) {
+  display: none !important;
+}
+
+body:not(.beforelogin) #sidebar .sect,
+body:not(.beforelogin) #sidebar .ffx-profile-card {
+  margin: 0 0 14px !important;
+  padding: 16px !important;
+  border: none !important;
+  border-radius: 16px !important;
+  background: #f7f9f9 !important;
+}
+
+body:not(.beforelogin) #sidebar .first-sect {
+  margin-top: 0 !important;
+}
+
+body:not(.beforelogin) #sidebar h2 {
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  color: #0f1419 !important;
+  opacity: 1 !important;
+  margin: 0 !important;
+}
+
+/* Card 1: Profile Card (#user_top + #user_stats) */
+body:not(.beforelogin) #sidebar #user_top {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin: 0 0 14px 0 !important;
+}
+
+body:not(.beforelogin) #sidebar #user_top a {
+  float: none !important;
+  margin: 0 !important;
+  width: 44px !important;
+  height: 44px !important;
+  flex-shrink: 0;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+  display: block !important;
+}
+
+body:not(.beforelogin) #sidebar #user_top a img {
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  border: 1px solid rgba(15, 20, 25, 0.08) !important;
+}
+
+body:not(.beforelogin) #sidebar #user_top h3 {
+  margin: 0 !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  color: #0f1419 !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+body:not(.beforelogin) #sidebar #user_stats {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 4px !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 12px 0 0 0 !important;
+  border-top: 1px solid #e6ecf0 !important;
+  overflow: visible !important;
+}
+
+body:not(.beforelogin) #sidebar #user_stats:after {
+  display: none !important;
+}
+
+body:not(.beforelogin) #sidebar #user_stats li {
+  float: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  text-align: center !important;
+}
+
+body:not(.beforelogin) #sidebar #user_stats li a {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  padding: 6px 4px !important;
+  border-radius: 10px !important;
+  color: #536471 !important;
+  font-size: 11px !important;
+  text-decoration: none !important;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+body:not(.beforelogin) #sidebar #user_stats li a:hover {
+  background: rgba(15, 20, 25, 0.05) !important;
+  color: #0f1419 !important;
+  text-decoration: none !important;
+}
+
+body:not(.beforelogin) #sidebar #user_stats .count {
+  display: block !important;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", sans-serif !important;
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+  color: #0f1419 !important;
+  margin-bottom: 2px !important;
+}
+
+body:not(.beforelogin) #sidebar #user_stats a:hover .count {
+  color: #1d9bf0 !important;
+}
+
+/* Card 2: Special Follow Card */
+.ffx-special-sidebar .ffx-sidebar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.ffx-sidebar-count {
+  padding: 1px 8px;
+  border-radius: 9999px;
+  background: #e8eef2;
+  color: #536471;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+.ffx-special-sidebar .ffx-sidebar-empty {
+  color: #536471;
+  font-size: 12px;
+  line-height: 1.55;
+  margin: 0 !important;
+}
+
+/* Card 3: My 5 Entries (#navtabs) */
+body:not(.beforelogin) #sidebar #navtabs,
+body:not(.beforelogin) #sidebar .ffx-sb-nav {
+  margin: 0 0 14px !important;
+  padding: 10px !important;
+  border: none !important;
+  border-radius: 16px !important;
+  background: #f7f9f9 !important;
+}
+
+body:not(.beforelogin) #sidebar #navtabs h2 {
+  margin: 4px 0 8px 10px !important;
+}
+
+body:not(.beforelogin) #sidebar #navtabs ul {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body:not(.beforelogin) #sidebar #navtabs li {
+  margin: 0 !important;
+  line-height: 1.4 !important;
+}
+
+body:not(.beforelogin) #sidebar #navtabs li a {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 9px 12px !important;
+  border-radius: 10px !important;
+  background: transparent !important;
+  background-image: none !important;
+  color: #0f1419 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+body:not(.beforelogin) #sidebar #navtabs li a:hover {
+  background: rgba(15, 20, 25, 0.06) !important;
+  color: #0f1419 !important;
+  text-decoration: none !important;
+}
+
+body:not(.beforelogin) #sidebar #navtabs li.current a {
+  background: #ffffff !important;
+  color: #0f1419 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 1px 3px rgba(15, 20, 25, 0.06);
+}
+
+body:not(.beforelogin) #sidebar #navtabs li a .label {
+  border: none !important;
+}
+
+body:not(.beforelogin) #sidebar #navtabs li a .count {
+  margin-left: auto !important;
+  padding: 1px 8px !important;
+  border-radius: 9999px !important;
+  background: #e8eef2 !important;
+  color: #536471 !important;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  line-height: 18px !important;
+}
+
+body:not(.beforelogin) #sidebar #navtabs li.current a .count {
+  background: rgba(29, 155, 240, 0.12) !important;
+  color: #1d9bf0 !important;
+}
+
+.ffx-special-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 280px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ffx-special-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 6px;
+  border-radius: 10px;
+  transition: background-color 0.15s;
+}
+
+.ffx-special-item:hover {
+  background: rgba(15, 20, 25, 0.05);
+}
+
+.ffx-special-user {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+  color: #0f1419 !important;
+  text-decoration: none !important;
+}
+
+.ffx-special-user:hover {
+  color: #1d9bf0 !important;
+}
+
+.ffx-special-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid rgba(15, 20, 25, 0.06);
+}
+
+.ffx-special-avatar-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #1d9bf0;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ffx-special-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ffx-special-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.ffx-special-album-link {
+  padding: 2px 9px;
+  border: 1px solid #cfd9de;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f1419 !important;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  text-decoration: none !important;
+  transition: background-color 0.15s;
+}
+
+.ffx-special-album-link:hover {
+  background: #e7e7e8 !important;
+  text-decoration: none !important;
+}
+
+.ffx-special-remove {
+  border: none;
+  background: transparent;
+  color: #8b98a5;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 3px;
+  opacity: 0;
+}
+
+.ffx-special-item:hover .ffx-special-remove {
+  opacity: 1;
+}
+
+.ffx-special-remove:hover {
+  color: #f4212e;
+}
+
+/* ================================================================
+   7. Pagination & Auto-load Status Line
+   ================================================================ */
+body:not(.beforelogin) .pagination {
+  margin-top: 0 !important;
+}
+
+body:not(.beforelogin) .pagination a.more,
+body:not(.beforelogin) .pagination a.more-left,
+body:not(.beforelogin) .pagination a.more-right,
+body:not(.beforelogin) .pagination a.more-browse {
+  display: none !important;
+}
+
+.ffx-autoload-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: #536471;
+}
+
+/* Fixed Back-to-Top Button */
+.ffx-back-to-top {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #e6ecf0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #0f1419;
+  box-shadow: 0 4px 14px rgba(15, 20, 25, 0.12);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.ffx-back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.ffx-back-to-top:hover {
+  background: #ffffff;
+  color: #1d9bf0;
+  border-color: #cfd9de;
+  box-shadow: 0 6px 18px rgba(15, 20, 25, 0.16);
+}
+
+.ffx-back-to-top:active {
+  transform: scale(0.94);
+}
+
+/* ================================================================
+   7.5 Browse Page ("随便看看") Header, Refresh Button & Inline Follow
+   ================================================================ */
+.ffx-browse-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 -20px 0;
+  padding: 12px 20px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #eff3f4;
+}
+
+.ffx-browse-title-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.ffx-browse-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f1419;
+}
+
+.ffx-browse-sub {
+  font-size: 12px;
+  color: #536471;
+}
+
+.ffx-browse-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 14px;
+  border: 1px solid #cfd9de;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f1419;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.ffx-browse-refresh-btn:hover:not(:disabled) {
+  background: #edf5fb;
+  border-color: #1d9bf0;
+  color: #1d9bf0;
+}
+
+.ffx-browse-refresh-btn:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.ffx-browse-refresh-btn .ffx-refresh-icon {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.ffx-browse-refresh-btn.is-loading .ffx-refresh-icon {
+  animation: ffx-spin 0.8s linear infinite;
+}
+
+@keyframes ffx-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.ffx-browse-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 16px 6px;
+}
+
+.ffx-follow-btn {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 6px 0 2px;
+  padding: 2px 10px;
+  border: 1px solid #0f1419;
+  border-radius: 9999px;
+  background: #0f1419;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 17px;
+  vertical-align: 1px;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, opacity 0.15s;
+}
+
+.ffx-follow-btn:hover:not(:disabled) {
+  background: #272c30;
+  border-color: #272c30;
+}
+
+.ffx-follow-btn.is-followed {
+  background: #eff3f4;
+  border-color: #cfd9de;
+  color: #536471;
+  cursor: default;
+}
+
+/* ================================================================
+   8. Enhanced Album Viewer & Lightbox
+   ================================================================ */
+.ffx-album-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 12px 0 14px;
+  padding: 10px 14px;
+  background: #f7f9f9;
+  border: 1px solid #eff3f4;
+  border-radius: 14px;
+}
+
+.ffx-album-title-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ffx-album-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #0f1419;
+}
+
+.ffx-album-stats {
+  font-size: 12px;
+  color: #536471;
+}
+
+.ffx-album-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ffx-album-btn {
+  padding: 5px 12px;
+  border: 1px solid #cfd9de;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f1419;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ffx-album-btn:hover {
+  background: #eff3f4;
+}
+
+.ffx-album-btn.is-active {
+  background: #0f1419;
+  border-color: #0f1419;
+  color: #ffffff;
+}
+
+.ffx-album-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.ffx-album-feed.is-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ffx-album-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #eff3f4;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.ffx-album-card:hover {
+  border-color: #cfd9de;
+  box-shadow: 0 4px 14px rgba(15, 20, 25, 0.06);
+}
+
+.ffx-album-media {
+  position: relative;
+  background: #f7f9f9;
+  text-align: center;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.ffx-album-img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+}
+
+.ffx-album-feed.is-grid .ffx-album-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.ffx-gif-tag {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(15, 20, 25, 0.75);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ffx-album-body {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ffx-album-caption {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #0f1419;
+  word-break: break-word;
+  white-space: pre-line;
+}
+
+.ffx-album-caption.is-loading {
+  color: #8b98a5;
+  font-size: 13px;
+}
+
+.ffx-album-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: #536471;
+}
+
+.ffx-album-orig-link {
+  color: #1d9bf0 !important;
+  text-decoration: none !important;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ffx-album-orig-link:hover {
+  text-decoration: underline !important;
+}
+
+.ffx-album-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  background: #f7f9f9;
+  border-radius: 14px;
+  font-size: 13px;
+  color: #536471;
+}
+
+/* Album Lightbox */
+.ffx-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ffx-lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 20, 25, 0.88);
+  backdrop-filter: blur(6px);
+}
+
+.ffx-lightbox-dialog {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  max-width: min(92vw, 920px);
+  max-height: 92vh;
+  width: 100%;
+  background: #000000;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+  color: #e7e9ea;
+}
+
+.ffx-lightbox-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000000;
+  min-height: 260px;
+  max-height: 68vh;
+  overflow: auto;
+  padding: 16px 56px;
+}
+
+.ffx-lightbox-img {
+  max-width: 100%;
+  max-height: 64vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.ffx-lightbox-info {
+  padding: 14px 20px 16px;
+  background: #16181c;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ffx-lightbox-caption {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #e7e9ea;
+  margin-bottom: 8px;
+  max-height: 130px;
+  overflow-y: auto;
+  white-space: pre-line;
+  word-break: break-word;
+}
+
+.ffx-lightbox-caption a {
+  color: #1d9bf0 !important;
+}
+
+.ffx-lightbox-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: #71767b;
+}
+
+.ffx-lightbox-orig {
+  color: #1d9bf0 !important;
+  text-decoration: none !important;
+  font-weight: 600;
+}
+
+.ffx-lightbox-orig:hover {
+  text-decoration: underline !important;
+}
+
+.ffx-lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(15, 20, 25, 0.75);
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 34px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.ffx-lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.ffx-lightbox-nav {
+  position: absolute;
+  top: 36%;
+  z-index: 4;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(15, 20, 25, 0.72);
+  color: #ffffff;
+  font-size: 24px;
+  line-height: 40px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.ffx-lightbox-nav:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ffx-lightbox-nav:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.ffx-lightbox-prev {
+  left: 12px;
+}
+
+.ffx-lightbox-next {
+  right: 12px;
+}

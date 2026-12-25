@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "饭否助手 (Fanfou+)",
+  "version": "1.0.0",
+  "description": "增强饭否网页体验：原创/转发区分过滤、特别关注与快捷入口、相册消息流浏览（突破半年可见不便）、滚动自动加载、时间线大图预览。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://fanfou.com/*",
+    "http://fanfou.com/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "饭否助手 (Fanfou+)",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://fanfou.com/*",
+        "http://fanfou.com/*"
+      ],
+      "css": [
+        "src/styles/content.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://fanfou.com/*",
+        "http://fanfou.com/*"
+      ],
+      "js": [
+        "src/shared/storage.js",
+        "src/shared/dom.js",
+        "src/modules/imageEnlarger.js",
+        "src/modules/timelineFilter.js",
+        "src/modules/specialFollow.js",
+        "src/modules/autoLoad.js",
+        "src/modules/browseEnhance.js",
+        "src/modules/albumViewer.js",
+        "src/content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}
