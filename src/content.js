@@ -57,7 +57,7 @@
       FFX.timelineFilter.applyFilter(settings, pageInfo);
       const posts = getStreamPosts();
       FFX.specialFollow.processPosts(posts, settings, pageInfo);
-      FFX.imageEnlarger.processPosts(posts, settings);
+      FFX.imageEnlarger.processPosts(posts, settings, pageInfo);
       FFX.autoLoad.update(settings);
       if (FFX.browseEnhance) {
         FFX.browseEnhance.update(posts, pageInfo);
@@ -80,7 +80,7 @@
       FFX.timelineFilter.applyFilter(currentSettings, pageInfo);
       const posts = getStreamPosts();
       FFX.specialFollow.processPosts(posts, currentSettings, pageInfo);
-      FFX.imageEnlarger.processPosts(posts, currentSettings);
+      FFX.imageEnlarger.processPosts(posts, currentSettings, pageInfo);
       FFX.autoLoad.update(currentSettings);
       if (FFX.browseEnhance) {
         FFX.browseEnhance.update(posts, pageInfo);
