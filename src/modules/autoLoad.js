@@ -178,6 +178,11 @@
     const anchor = document.querySelector('.pagination') || document.querySelector('.paginator');
     if (!anchor) return;
 
+    // Hide old numbered .paginator on stream pages once auto-load takes over
+    if (anchor.classList.contains('paginator') && document.querySelector('#stream ol')) {
+      anchor.classList.add('ffx-hidden');
+    }
+
     if (!statusBar || !document.contains(statusBar)) {
       const { el } = window.FFX.dom;
       statusBar = el('div', { id: 'ffx-autoload-bar', className: 'ffx-autoload-bar' }, [

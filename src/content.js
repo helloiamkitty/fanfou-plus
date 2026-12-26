@@ -46,6 +46,11 @@
     currentSettings = settings;
     pageInfo = FFX.dom.getPageInfo();
 
+    if (document.body) {
+      document.body.classList.toggle('ffx-page-home', pageInfo.type === 'home');
+      document.body.classList.toggle('ffx-page-profile', pageInfo.type === 'profile');
+    }
+
     markActiveTopNav();
 
     // 1. Sidebar special-follow quick access, home sidebar cleanup & profile buttons
@@ -144,7 +149,18 @@
   }
 
   function initBackToTop() {
-    if (!pageInfo || pageInfo.type !== 'home') return;
+    if (!pageInfo) return;
+    const supported =
+      pageInfo.hasStream ||
+      pageInfo.hasAlbum ||
+      pageInfo.type === 'home' ||
+      pageInfo.type === 'profile' ||
+      pageInfo.type === 'album' ||
+      pageInfo.type === 'browse' ||
+      pageInfo.type === 'mentions' ||
+      pageInfo.type === 'favorites' ||
+      pageInfo.type === 'search';
+    if (!supported) return;
     if (document.querySelector('#ffx-back-to-top')) return;
 
     const btn = document.createElement('button');

@@ -119,6 +119,41 @@
     });
   }
 
+  function organizeProfileSidebar(sidebar, specialSect) {
+    // Wrap #user_infos and #user_stats into a unified X-style profile card
+    const userInfos = sidebar.querySelector('#user_infos');
+    const userStats = sidebar.querySelector('#user_stats');
+    let profileCard = sidebar.querySelector('#ffx-profile-card');
+
+    if ((userInfos || userStats) && !profileCard) {
+      const { el } = window.FFX.dom;
+      const firstSect = sidebar.querySelector('.first-sect');
+      if (firstSect && (firstSect.contains(userInfos) || firstSect.contains(userStats))) {
+        firstSect.id = firstSect.id || 'ffx-profile-card';
+        firstSect.classList.add('ffx-profile-card');
+        profileCard = firstSect;
+      } else {
+        profileCard = el('div', { id: 'ffx-profile-card', className: 'sect ffx-profile-card' });
+        sidebar.insertBefore(profileCard, sidebar.firstChild);
+        if (userInfos) profileCard.appendChild(userInfos);
+        if (userStats) profileCard.appendChild(userStats);
+      }
+    }
+
+    // Style any .stabs on profile page with the same modern nav card class
+    const stabs = sidebar.querySelectorAll('.stabs');
+    stabs.forEach((s) => s.classList.add('ffx-sb-nav'));
+
+    // Keep clean order: Profile Info/Stats -> Profile Nav Tabs -> Special Follow -> Friends/Other
+    if (specialSect) {
+      const firstNav = sidebar.querySelector('.stabs.ffx-sb-nav');
+      const anchor = firstNav || profileCard;
+      if (anchor && anchor.nextSibling !== specialSect) {
+        anchor.insertAdjacentElement('afterend', specialSect);
+      }
+    }
+  }
+
   function renderSidebarWidget(settings, pageInfo) {
     const sidebar = document.querySelector('#sidebar');
     if (!sidebar) return;
@@ -206,14 +241,21 @@
 
     if (pageInfo && pageInfo.type === 'home') {
       organizeHomeSidebar(sidebar, sect);
+    } else if (pageInfo && pageInfo.type === 'profile') {
+      organizeProfileSidebar(sidebar, sect);
     }
   }
 
-  function processPosts(posts, settings) {
+  function processPosts(posts, settings, pageInfo) {
     const specialFollows = (settings && settings.specialFollows) || [];
+    const isProfilePage = Boolean(pageInfo && pageInfo.type === 'profile');
 
     posts.forEach((li) => {
       if (li.classList.contains('sys')) return;
+      if (isProfilePage) {
+        li.classList.remove('ffx-special-post');
+        return;
+      }
       const authorId = li.dataset.ffxAuthor;
       if (!authorId) return;
 
